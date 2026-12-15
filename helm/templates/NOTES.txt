@@ -1,0 +1,8 @@
+Profiles "{{ .Release.Name }}" deployed to namespace "{{ .Release.Namespace }}".
+
+Watch the pods start:
+  kubectl -n {{ .Release.Namespace }} get pods -l app.kubernetes.io/instance={{ .Release.Name }} -w
+
+Call the API from the laptop:
+  kubectl -n {{ .Release.Namespace }} port-forward svc/{{ .Release.Name }} 8002:8000
+  curl http://localhost:8002/health/ready (API docs: http://localhost:8002/docs)

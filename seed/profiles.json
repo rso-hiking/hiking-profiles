@@ -1,0 +1,31 @@
+{
+  "profiles": [
+    {
+      "userId": "ana",
+      "displayName": "Ana",
+      "fitness": "high",
+      "experience": "expert",
+      "maxDailyHours": 8,
+      "preferredDifficulty": "hard",
+      "gear": ["headlamp", "helmet", "via ferrata set", "first aid kit"]
+    },
+    {
+      "userId": "bor",
+      "displayName": "Bor",
+      "fitness": "moderate",
+      "experience": "intermediate",
+      "maxDailyHours": 5,
+      "preferredDifficulty": "moderate",
+      "gear": ["hiking poles", "rain jacket"]
+    },
+    {
+      "userId": "cene",
+      "displayName": "Cene",
+      "fitness": "low",
+      "experience": "beginner",
+      "maxDailyHours": 3,
+      "preferredDifficulty": "easy",
+      "gear": []
+    }
+  ]
+}
